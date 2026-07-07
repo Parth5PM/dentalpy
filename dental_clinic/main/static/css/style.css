@@ -1,0 +1,371 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:#333;
+    overflow-x:hidden;
+}
+
+
+/* HERO */
+
+
+.hero{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:70px 8%;
+    background:#fff8f5;
+
+}
+
+
+
+.hero-text{
+
+    width:45%;
+
+}
+
+
+.hero-text h1{
+
+    font-size:55px;
+    line-height:1.2;
+
+}
+
+
+.hero-text span{
+
+    color:#8b0000;
+
+}
+
+
+.hero-text p{
+
+    margin:20px 0;
+    font-size:18px;
+
+}
+
+
+
+.hero-img{
+
+    width:50%;
+
+}
+
+
+.hero-img img{
+
+    width:100%;
+    max-width:600px;
+    border-radius:10px;
+
+}
+
+
+
+
+
+/* ALL SECTIONS */
+
+
+section{
+
+    padding:60px 8%;
+
+}
+
+
+
+section h4{
+
+    text-align:center;
+    color:#9b0000;
+
+}
+
+
+
+section h2{
+
+    text-align:center;
+    color:#8b0000;
+    margin:15px 0 40px;
+
+}
+
+
+
+
+
+/* SERVICES */
+
+
+.services{
+
+display:grid;
+
+grid-template-columns:repeat(6,1fr);
+
+gap:20px;
+
+}
+
+
+
+.card{
+
+padding:25px;
+
+text-align:center;
+
+box-shadow:0 0 15px #ddd;
+
+border-radius:10px;
+
+background:white;
+
+}
+
+
+
+
+/* DOCTOR */
+
+
+.doctor{
+
+display:flex;
+
+align-items:center;
+
+gap:50px;
+
+}
+
+
+
+.doctor img{
+
+width:350px;
+
+}
+
+
+
+
+
+/* APPOINTMENT */
+
+
+.appointment{
+
+background:#8b0000;
+
+border-radius:20px;
+
+color:white;
+
+}
+
+
+.appointment h2{
+
+color:white;
+
+}
+
+
+form{
+
+display:grid;
+
+gap:15px;
+
+}
+
+
+input,textarea{
+
+padding:15px;
+
+border:none;
+
+border-radius:5px;
+
+}
+
+
+
+
+
+
+/* REVIEWS */
+
+
+.reviews{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+
+}
+
+
+.reviews div{
+
+padding:25px;
+
+box-shadow:0 0 15px #ddd;
+
+border-radius:10px;
+
+}
+
+
+
+
+
+/* MAP */
+
+
+.map iframe{
+
+border:0;
+
+}
+
+
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#8b0000;
+
+color:white;
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+padding:50px 8%;
+
+gap:30px;
+
+}
+
+
+
+footer img{
+
+width:170px;
+
+}
+
+
+
+
+
+/* WHATSAPP */
+
+
+.whatsapp{
+
+position:fixed;
+
+right:30px;
+
+bottom:30px;
+
+background:#25d366;
+
+color:white;
+
+padding:18px 22px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:900px){
+
+
+.hero{
+
+flex-direction:column;
+
+}
+
+
+.hero-text,
+.hero-img{
+
+width:100%;
+
+}
+
+
+.services{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+
+.doctor{
+
+flex-direction:column;
+
+}
+
+
+.reviews{
+
+grid-template-columns:1fr;
+
+}
+
+
+footer{
+
+grid-template-columns:1fr;
+
+}
+
+
+nav{
+
+display:none;
+
+}
+
+
+}

@@ -1,0 +1,224 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trident Dental Clinic Footer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* FOOTER BASE */
+.site-footer {
+    background: #791a1f; 
+    color: white;
+    padding-top: 50px; 
+    width: 100%;
+}
+
+/* MAIN AREA */
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr 0.9fr 1.3fr; 
+    gap: 40px; 
+    align-items: start;
+}
+
+/* LOGO AREA */
+.brand-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.footer-logo {
+    width: 230px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+/* Slight interactive lift on logo hover */
+.brand-column a:hover .footer-logo {
+    transform: scale(1.02);
+}
+
+/* HEADINGS */
+h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 22px;
+    letter-spacing: 0.5px;
+}
+
+/* LINKS & LISTS */
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin-bottom: 12px;
+}
+
+/* Default state for lists anchor tags */
+ul li a {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.80); 
+    text-decoration: none;
+    display: inline-block;
+    transition: color 0.2s ease-in-out, text-decoration 0.2s ease-in-out;
+}
+
+/* Hover/Highlight state for list anchor tags */
+ul li a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px; /* Gives the underline breathing room */
+}
+
+/* CONTACT INFO */
+.contact p {
+    display: flex; 
+    align-items: flex-start; 
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+/* Default state for contact anchor links */
+.contact p a {
+    font-size: 14px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.80);
+    text-decoration: none;
+    transition: color 0.2s ease-in-out, text-decoration 0.2s ease-in-out;
+}
+
+/* Hover/Highlight state for contact anchor links */
+.contact p a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.contact i {
+    width: 16px;
+    text-align: center;
+    margin-top: 3px; 
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.90);
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+    margin-top: 50px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15); 
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.heart {
+    color: #ff4d4d; 
+}
+
+/* RESPONSIVE LAYOUT */
+@media(max-width: 992px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr; 
+        gap: 40px;
+    }
+}
+
+@media(max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr; 
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 20px 5%;
+    }
+}
+</style>
+</head>
+<body>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="brand-column">
+            <a href="#"><img src="{% static 'images/finalfooterlogo.png' %}" class="footer-logo" alt="Trident Dental Clinic Logo"></a>
+        </div>
+
+        <div>
+            <h3>QUICK LINKS</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Doctors</a></li>
+                <li><a href="#">Patient Stories</a></li>
+                <li><a href="#">Insights</a></li>
+                <li><a href="#">Reach Us</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>OUR SERVICES</h3>
+            <ul>
+                <li><a href="#">Dental Implants</a></li>
+                <li><a href="#">Smile Designing</a></li>
+                <li><a href="#">Root Canal</a></li>
+                <li><a href="#">Orthodontics</a></li>
+                <li><a href="#">Teeth Whitening</a></li>
+                <li><a href="#">Preventive Care</a></li>
+            </ul>
+        </div>
+
+        <div class="contact">
+            <h3>CONTACT US</h3>
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                <a href="https://maps.google.com" target="_blank">
+                    21/53, Madhyam Marg, Sector 21, Mansarovar, Jaipur, Rajasthan - 302020
+                </a>
+            </p>
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+918107510266">+91 81075 10266</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:tridentdental1994@gmail.com">tridentdental1994@gmail.com</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                <a href="#">Mon - Sun: 10AM - 2PM | <br>4PM - 9PM</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2024 Trident Dental Clinic. All Rights Reserved.</p>
+        <p>Designed with <span class="heart">♥</span> for Healthy Smiles</p>
+    </div>
+</footer>
+
+</body>
+</html>
